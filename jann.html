@@ -30,6 +30,11 @@
 
     <div class="content-section jann-section">
       <h2>JANN</h2>
+
+      <div class="site-notice">
+        <p>JANN (The AEROSINT) is an open-source aerospace and defense intelligence monitoring publication produced by Applied Information Services, LLC. Content is based exclusively on publicly available sources. Nothing published through JANN constitutes professional, legal, or investment advice. Subscription and data handling are governed by Substack's Terms of Use and Privacy Policy.</p>
+      </div>
+
       <p>Joint Aerosint News Network.</p>
 
       <div class="substack-embed">
@@ -50,10 +55,15 @@
       .then(response => response.text())
       .then(data => document.getElementById('header-placeholder').innerHTML = data);
     
-    // Load footer  
+    // Load footer
     fetch('includes/footer.html')
       .then(response => response.text())
-      .then(data => document.getElementById('footer-placeholder').innerHTML = data);
+      .then(data => {
+        document.getElementById('footer-placeholder').innerHTML = data;
+        document.querySelectorAll('.ais-copyright-year').forEach(el => {
+          el.textContent = new Date().getFullYear();
+        });
+      });
   </script>
 
 </body>
