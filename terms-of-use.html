@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Terms of Use | Applied Information Services">
+  <title>Terms of Use | Applied Information Services</title>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-CWY00FKP9J"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-CWY00FKP9J');
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css?v=11">
+</head>
+<body>
+  <div id="header-placeholder"></div>
+
+  <div class="page-content">
+    <div class="crumb"><a href="index.html">← Back to Home</a></div>
+
+    <div class="content-section">
+      <h2>Terms of Use</h2>
+      <p>Terms of Use for this website and AIS products, including Crystal Peak and JANN/The AEROSINT, are currently in preparation and will be published here. By accessing this website, you agree that your use is subject to applicable U.S. law and the legal notices contained in the footer of this site. For inquiries, contact: <a href="mailto:info@appliedinformationservices.com">info@appliedinformationservices.com</a></p>
+    </div>
+  </div>
+
+  <div id="footer-placeholder"></div>
+
+  <script>
+    fetch('includes/header.html')
+      .then(response => response.text())
+      .then(data => document.getElementById('header-placeholder').innerHTML = data);
+
+    fetch('includes/footer.html')
+      .then(response => response.text())
+      .then(data => {
+        document.getElementById('footer-placeholder').innerHTML = data;
+        document.querySelectorAll('.ais-copyright-year').forEach(el => {
+          el.textContent = new Date().getFullYear();
+        });
+      });
+  </script>
+</body>
+</html>
