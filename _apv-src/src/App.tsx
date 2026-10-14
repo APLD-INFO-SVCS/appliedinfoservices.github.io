@@ -1,5 +1,5 @@
 import { useMemo, useRef, useState } from "react";
-import type MapLibreGL from "maplibre-gl";
+import type * as MapLibreGL from "maplibre-gl";
 import { MapStage } from "./components/MapStage";
 import { ControlPanel } from "./components/ControlPanel";
 import { ExportButton } from "./components/ExportButton";

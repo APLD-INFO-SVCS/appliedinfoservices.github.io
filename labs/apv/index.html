@@ -7,24 +7,23 @@
   <meta name="robots" content="noindex, nofollow">
   <title>APV | Applied Information Labs</title>
 
-  <!-- Google Analytics (same ID as rest of site) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-CWY00FKP9J"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-CWY00FKP9J');
-  </script>
-
+  <!-- Google Analytics: consent-gated, see js/cookie-consent.js -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
 
   <!-- Shared site stylesheet -->
   <link rel="stylesheet" href="../../css/main.css?v=17">
-  <script type="module" crossorigin src="/labs/apv/assets/index-Vdq1Hg6u.js"></script>
-  <link rel="stylesheet" crossorigin href="/labs/apv/assets/index-PrMMlO-5.css">
+  <script type="module" crossorigin src="/labs/apv/assets/index-DYVk2143.js"></script>
+  <link rel="stylesheet" crossorigin href="/labs/apv/assets/index-CmqifzaZ.css">
 </head>
 <body>
+  <div id="cookie-banner" class="cookie-banner" hidden>
+    <p class="cookie-banner-text">We use cookies for basic site analytics. <a href="/privacy-policy.html">Privacy Policy</a></p>
+    <div class="cookie-banner-actions">
+      <button id="cookie-decline" type="button" class="cookie-banner-btn">Decline</button>
+      <button id="cookie-accept" type="button" class="cookie-banner-btn cookie-banner-btn-primary">Accept</button>
+    </div>
+  </div>
   <div id="header-placeholder"></div>
 
   <div class="page-content">
@@ -73,6 +72,7 @@
       .catch(function () { /* footer load failed — page still functional */ });
   </script>
 
+  <script src="/js/cookie-consent.js"></script>
   <script src="/js/nav-menu.js"></script>
 </body>
 </html>

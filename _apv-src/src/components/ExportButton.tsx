@@ -1,5 +1,5 @@
 import { useState, type MutableRefObject, type RefObject } from "react";
-import type MapLibreGL from "maplibre-gl";
+import type * as MapLibreGL from "maplibre-gl";
 import type { AppConfig, MapTheme } from "@/lib/config";
 import type { ResolvedAirport } from "@/lib/airportIndex";
 
