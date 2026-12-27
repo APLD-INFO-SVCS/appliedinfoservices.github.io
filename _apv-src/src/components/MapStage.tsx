@@ -1,5 +1,5 @@
 import { useEffect, useMemo, type MutableRefObject } from "react";
-import type MapLibreGL from "maplibre-gl";
+import type * as MapLibreGL from "maplibre-gl";
 import { Map as MapLibreMap, MapControls, type MapViewport } from "@/components/ui/map";
 import {
   FlightAirport,
